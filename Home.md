@@ -1,5 +1,5 @@
 ## Problem Statement
-Store, Visualize and Analze SCADA history data in IT LAN / Secure Internet space
+Store, Visualize and Analze SCADA history data in IT LAN / through secure internet access
 
 ## Challenges
 1. Store the data in a database for better data integrity, faster data access and data manipulation
