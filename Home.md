@@ -26,3 +26,6 @@ TimescaleDB partitions a single timeseries table into multiple tables (chunks) b
 4. To ingest the data daily into the database, we have created a python script that triggers daily at a user defined time.
 
 5. To enable data access or data analysis over the internet with security, we have hosted a web server that use ASP.NET Core Web framework.
+
+## TimescaleDB Architecture
+<img src="https://assets.iobeam.com/images/docs/illustration-hypertable-chunk.svg"/>
